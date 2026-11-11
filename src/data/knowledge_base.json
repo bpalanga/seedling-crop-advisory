@@ -1,0 +1,870 @@
+{
+  "version": "1.0.0",
+  "crops": {
+    "maize": {
+      "scientific_name": "Zea mays",
+      "labels": {
+        "en": "Maize",
+        "sw": "Mahindi",
+        "kqn": "Mataba",
+        "lue": "Mawundwe"
+      }
+    },
+    "cassava": {
+      "scientific_name": "Manihot esculenta",
+      "labels": {
+        "en": "Cassava",
+        "sw": "Muhogo",
+        "kqn": "Tumpo",
+        "lue": "Tundu"
+      }
+    },
+    "tomato": {
+      "scientific_name": "Solanum lycopersicum",
+      "labels": {
+        "en": "Tomato",
+        "sw": "Nyanya",
+        "kqn": "Matimati",
+        "lue": "Matimati"
+      }
+    }
+  },
+  "classes": {
+    "maize_healthy": {
+      "crop": "maize",
+      "category": "healthy",
+      "status_level": "healthy",
+      "is_deficiency": false,
+      "translations": {
+        "en": {
+          "name": "Healthy Maize",
+          "review_status": "Verified",
+          "symptoms": "Vibrant dark green leaves, uniform shape without pest chewing, holes, or discoloration.",
+          "cause": "Optimal soil moisture, balanced nutrition, and absence of damaging pest populations.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Maintain regular weeding around plant bases to prevent competition for moisture.",
+            "Apply well-cured compost or kraal manure at weeding intervals to maintain organic matter.",
+            "Continue scouting weekly under the leaves for early signs of egg laying."
+          ],
+          "chemical_treatments": [
+            "No chemical intervention needed for healthy foliage.",
+            "Ask your local agricultural extension officer for seasonal scouting advice."
+          ],
+          "prevention": "Rotate with legumes next season to maintain soil nitrogen balance."
+        },
+        "sw": {
+          "name": "Mahindi Yenye Afya",
+          "review_status": "Regional Translation, Field Review Recommended",
+          "symptoms": "Majani ya kijani kibichi yenye nguvu, bila mashimo, madoa wala uharibifu wa wadudu.",
+          "cause": "Unyevu mzuri wa udongo, virutubisho vya kutosha, na kutokuwepo kwa wadudu waharibifu.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Endelea kupalilia vizuri ili magugu yasishindanie maji na mbolea na mahindi.",
+            "Weka mboji iliyoiva au samadi ya mifugo shambani ili kuongeza rutuba ya udongo.",
+            "Kagua mashina kila wiki ili kugundua viwavi mapema kabla hawajaongezeka."
+          ],
+          "chemical_treatments": [
+            "Hakuna haja ya dawa kwa mmea wenye afya.",
+            "Wasiliana na afisa ugani wako wa kilimo kwa maelekezo ya msimu."
+          ],
+          "prevention": "Badilisha mazao msimu ujao kwa kupanda maharagwe au mikunde."
+        },
+        "kqn": {
+          "name": "Mataba Akosa Bulongo",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Mabula afita bulongo, kwabula bipunda nangwa tupembya twa konaunaula.",
+          "cause": "Mavu awama, mema akwasha bulongo ne kubula tupembya.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Tendekayi kuseva nsonhi pepi na mataba pa kuba amba akome bulongo.",
+            "Bikangai buto bwa nyama nangwa mufuno wa masusu pa kukwasha mavu.",
+            "Talaingai mu mabula jimo pa mulungu kukeba bipembya bicheche."
+          ],
+          "chemical_treatments": [
+            "Kekabikwe bwanga bwa kupomba ne pa mataba akosa.",
+            "Ipuzhai balamuna ba bya bujimi (extension officers) pa bya kulama mataba."
+          ],
+          "prevention": "Byalai nchawa (beans) kimye kya mvula ikwabo kukwasha mavu."
+        },
+        "lue": {
+          "name": "Mawundwe Amangana",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Matondo a mahaza amangana, kawesi na viphungu chipwe zifungwezye ko.",
+          "cause": "Mavu amwaza, meya akukwana nakuhona chuma chakupihisa.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Twalenuho kulima mwila linga mawundwe anyingilile meya.",
+            "Hakenu vungunduji chipwe wanga wamavu linga mavu akose.",
+            "Talenu matondo a mawundwe chalumingo hikulumingo."
+          ],
+          "chemical_treatments": [
+            "Kashika kupombela wanga ha chimbuto chamangana ko.",
+            "Hulisenu vakulweza vyakuna (local extension officers) vyakulama vimbuto."
+          ],
+          "prevention": "Kunenenu mandondo nakulongesa mavu mumwaka uneeza."
+        }
+      }
+    },
+    "maize_fall_armyworm": {
+      "crop": "maize",
+      "category": "pest",
+      "status_level": "disease",
+      "is_deficiency": false,
+      "translations": {
+        "en": {
+          "name": "Fall Armyworm Damage",
+          "review_status": "Verified",
+          "symptoms": "Ragged holes chewed in leaves, sawdust-like caterpillar frass inside the plant whorl/funnel.",
+          "cause": "Caterpillar larvae of the night-flying moth (Spodoptera frugiperda) feeding inside plant whorls.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Handpick caterpillars from plant whorls in early morning or late afternoon and crush them.",
+            "Pour a small pinch of clean dry wood ash or dry river sand into the central whorl to suffocate the caterpillars.",
+            "Spray homemade botanical extract from crushed neem leaves or chili-garlic soap solution directly into the funnel."
+          ],
+          "chemical_treatments": [
+            "Ask your local agricultural extension officer for safe products, correct application amounts, and required protective gear.",
+            "Do not apply unknown chemicals without professional guidance."
+          ],
+          "prevention": "Plant early at the very first rains; intercrop maize with desmodium and border with Napier grass (Push-Pull strategy)."
+        },
+        "sw": {
+          "name": "Uharibifu wa Funza wa Jeshi",
+          "review_status": "Regional Translation, Field Review Recommended",
+          "symptoms": "Mashimo yaliyoraruka kwenye majani na kinyesi chenye mfano wa unga wa msumeno ndani ya kiini cha mmea.",
+          "cause": "Viwavi wa kipepeo wa usiku wanaokula sehemu laini ndani ya mfuniko wa mahindi machanga.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Okota viwavi kwa mikono asubuhi na mapema au jioni na kuwaua.",
+            "Weka kiasi kidogo cha majivu masafi ya jikoni au mchanga mkavu ndani ya kiini cha mmea kuwafunga pumzi.",
+            "Nyunyizia maji ya majani ya mwarobaini au kitunguu saumu kilichochanganywa na sabuni ndani ya kiini."
+          ],
+          "chemical_treatments": [
+            "Uliza afisa ugani wako wa kilimo kwa dawa salama zilizoidhinishwa, vipimo sahihi, na mavazi ya kinga.",
+            "Usitumie kemikali usizozijua bila ushauri wa kitaalamu."
+          ],
+          "prevention": "Panda mapema mara mvua ya kwanza inapoanza; changanya mahindi na mimea ya kufukuza wadudu kama desmodium."
+        },
+        "kqn": {
+          "name": "Konaunaula kwa Bipembya bya Maswanyi",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Bipunda bikatampe mu mabula a mataba ne mashiku a bipembya mu mutwe wa kitaba.",
+          "cause": "Tupembya twa bufuku tulala mai mu mutwe wa kitaba kacheche.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Tolelangai bipembya na maboko lukelo lwa lelo kabiji mwipaye.",
+            "Shililai buto bwa kushingula mu mutwe wa kitaba amba bipembya bifwe.",
+            "Shingilai mema a mabula a neem ne sabuni mu mukolo wa kitaba."
+          ],
+          "chemical_treatments": [
+            "Ipuzhai balamuna ba bujimi (local extension officers) pa michi yawama ne bweshi bwa kufwako.",
+            "Kanda mukapompela michi yo mubula kuyuka ne."
+          ],
+          "prevention": "Byalai mataba bukiji kimye kya mvula mutanshi, kabiji byalangai pamo na nchawa."
+        },
+        "lue": {
+          "name": "Kupihisa cha Viphungu vya Maswalale",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Kupashuka cha matondo a mawundwe na musu wamwaza mu mutwe wa chimbuto.",
+          "cause": "Viphungu vyeji kusemukulwila mu mutwe wa mawundwe aze achili amanyike.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Kuvumbula viphungu na livoko chimene chachili linga mwijive.",
+            "Kuhaka uto wakukosoka mu mutwe wa mawundwe linga viphungu vifwe.",
+            "Kupombela meya a matondo a neem hamwe na sopo mu mukolo."
+          ],
+          "chemical_treatments": [
+            "Hulisenu vakulweza vyakuna (local extension officers) vyawanga wamwaza wakupombela navizalo vyakulikafwa.",
+            "Kanda mukapombela wanga uze kamwajiwukileko."
+          ],
+          "prevention": "Kukuna chimene omu vula yatovoka, nakukuna mawundwe hamwe na mandondo."
+        }
+      }
+    },
+    "maize_streak_virus": {
+      "crop": "maize",
+      "category": "virus",
+      "status_level": "disease",
+      "is_deficiency": false,
+      "translations": {
+        "en": {
+          "name": "Maize Streak Virus (MSV)",
+          "review_status": "Verified",
+          "symptoms": "Continuous or broken pale yellow and white stripes running parallel to leaf veins; stunted plant height.",
+          "cause": "Gemini virus transmitted by tiny sap-sucking leafhopper insects (Cicadulina species).",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Immediately rogue (uproot) severely stunted, infected young plants and bury them outside the field to reduce virus spread.",
+            "Keep field borders thoroughly weeded to eliminate wild grasses where leafhoppers breed.",
+            "Do not let diseased plants remain in the field during weeding."
+          ],
+          "chemical_treatments": [
+            "Ask your local agricultural extension officer for safe products, correct application amounts, and required protective gear.",
+            "Do not apply unknown chemicals without professional guidance."
+          ],
+          "prevention": "Plant certified MSV-tolerant maize varieties recommended by your district extension team; avoid planting downwind of older maize."
+        },
+        "sw": {
+          "name": "Ugonjwa wa Michirizi ya Mahindi",
+          "review_status": "Regional Translation, Field Review Recommended",
+          "symptoms": "Mistari ya njano na meupe inayofanana inayofuata mishipa ya majani; mmea unadumaa na kukosa nguvu.",
+          "cause": "Virusi vinavyoenezwa na wadudu wadogo wanaoruka (vidukari vya majani).",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Ng'oa mara moja mimea iliyoathirika sana na kuifukia ardhini nje ya shamba ili kuzuia maambukizi zaidi.",
+            "Palilia kingo za shamba ili kuondoa nyasi pori zinazohifadhi vidukari.",
+            "Usiache mabaki ya mimea yenye ugonjwa shambani."
+          ],
+          "chemical_treatments": [
+            "Uliza afisa ugani wako wa kilimo kwa dawa salama zilizoidhinishwa, vipimo sahihi, na mavazi ya kinga.",
+            "Usitumie kemikali usizozijua bila ushauri wa kitaalamu."
+          ],
+          "prevention": "Panda mbegu zilizoidhinishwa zinazostahimili michirizi (MSV) na epuka kupanda karibu na mahindi ya zamani."
+        },
+        "kqn": {
+          "name": "Kikolwa kya Mishinga mu Mataba",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Mishinga yabila ya maseba mu mabula a mataba; kitaba kibula kukoma bulongo.",
+          "cause": "Kikolwa kitambishiwa na tupembya tucheche tusuma mu mabula.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Zulai mataba akola na mishinga kabiji mwiajike panse ya bujimi.",
+            "Sevangai nsonhi ya ku mupaka ya bujimi mwakusama tupembya.",
+            "Kanda mwaleka mataba akola mu bujimi ne."
+          ],
+          "chemical_treatments": [
+            "Ipuzhai balamuna ba bujimi (local extension officers) pa michi yawama ne bweshi bwa kufwako.",
+            "Kanda mukapompela michi yo mubula kuyuka ne."
+          ],
+          "prevention": "Byalai nkunwa ikosa ya mataba yalumbululwa na balamuna ba bujimi."
+        },
+        "lue": {
+          "name": "Musongo wa Mvumbo ya Mawundwe",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Mvumbo yajila yamunyenye mu matondo a mawundwe; mawundwe kawesi nakukola nawa amanyike.",
+          "cause": "Musongo weji kwijila na tupembe twatundende tweji kusuma matondo.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Vumbulenu mawundwe aze anavizi nawakuvundikila hehi nahande.",
+            "Limenu nsalu zili kusongo yakana linga tuhona kusama tupembe.",
+            "Kanda mwecha mawundwe anavizi mukati yachimboto ko."
+          ],
+          "chemical_treatments": [
+            "Hulisenu vakulweza vyakuna (local extension officers) vyawanga wamwaza wakupombela navizalo vyakulikafwa.",
+            "Kanda mukapombela wanga uze kamwajiwukileko."
+          ],
+          "prevention": "Kunenenu mbuto yamangana ize yakanyisa musongo uno."
+        }
+      }
+    },
+    "maize_nitrogen_deficiency": {
+      "crop": "maize",
+      "category": "deficiency",
+      "status_level": "warning",
+      "is_deficiency": true,
+      "translations": {
+        "en": {
+          "name": "Maize Nitrogen Deficiency",
+          "review_status": "Verified",
+          "symptoms": "Pale yellowing starting at leaf tips and moving down the central midrib in a V-shape, beginning on older lower leaves.",
+          "cause": "Depleted soil nitrogen due to sandy soil leaching, heavy rains, or insufficient organic soil amendments.",
+          "nutrients_needed": "Nitrogen (N) to restore chlorophyll synthesis and vegetative foliage vigor.",
+          "organic_treatments": [
+            "Side-dress with well-decomposed cattle, goat, or poultry manure along plant rows before ear formation.",
+            "Apply liquid manure tea (steeped animal manure in water for 10 days) diluted 1:5 around roots.",
+            "Incorporate green manure leguminous cover crops (velvet bean, cowpea) into soil."
+          ],
+          "chemical_treatments": [
+            "Ask your local agricultural extension officer for safe products, correct application amounts, and required protective gear.",
+            "Do not apply unknown chemicals without professional guidance."
+          ],
+          "prevention": "Apply basal organic manure at planting; rotate maize with groundnuts, soybeans, or pigeon peas every year."
+        },
+        "sw": {
+          "name": "Upungufu wa Nitrogen Katika Mahindi",
+          "review_status": "Regional Translation, Field Review Recommended",
+          "symptoms": "Majani ya chini kugeuka njano kuanzia ncha ya jani kuelekea kati katika umbo la herufi V.",
+          "cause": "Kupungua kwa madini ya nitrogen ardhini kutokana na mvua nyingi au ukosefu wa mbolea.",
+          "nutrients_needed": "Nitrogen (N) kurejesha rangi ya kijani na ukuaji mzuri wa mmea.",
+          "organic_treatments": [
+            "Weka samadi iliyoiva vizuri ya ng'ombe, mbuzi au kuku kando ya mistari ya mahindi.",
+            "Tumia mbolea ya maji ya samadi iliyochanganywa vizuri na kumwagilia kwenye shina.",
+            "Changanya mimea ya jamii ya kunde shambani ili kuongeza hewa ya nitrogen ardhini."
+          ],
+          "chemical_treatments": [
+            "Uliza afisa ugani wako wa kilimo kwa dawa salama zilizoidhinishwa, vipimo sahihi, na mavazi ya kinga.",
+            "Usitumie kemikali usizozijua bila ushauri wa kitaalamu."
+          ],
+          "prevention": "Weka mbolea ya kutosha ya kikaboni wakati wa kupanda; badilisha mahindi na mikunde kila mwaka."
+        },
+        "kqn": {
+          "name": "Kupwa kwa Mufuno wa Nitrogen mu Mataba",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Mabula a panshi abila maseba kufuma ku musongo wa libula kuya pakachi mu kishibilo kya V.",
+          "cause": "Mufuno wa mavu wapwa na mvula nangwa kubula kubika mufuno.",
+          "nutrients_needed": "Mufuno wa Nitrogen wa kukwasha mabula kukosa bulongo.",
+          "organic_treatments": [
+            "Shilai mufuno wa masusu nangwa nyama mu milongo ya mataba kanda asonge.",
+            "Nyunyijilai mema a mufuno a masusu pa mizhi ya mataba.",
+            "Byalangai mataba pamo na nchawa pa kukwasha mavu."
+          ],
+          "chemical_treatments": [
+            "Ipuzhai balamuna ba bujimi (local extension officers) pa michi yawama ne bweshi bwa kufwako.",
+            "Kanda mukapompela michi yo mubula kuyuka ne."
+          ],
+          "prevention": "Bikangai buto bwa nyama kimye kya kubyala; chinuzhai mataba na kapenta nangwa soyo."
+        },
+        "lue": {
+          "name": "Kuhona cha Ulemu wa Mavu (Nitrogen) mu Mawundwe",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Matondo amwishi anavizi munyenye kufuma kusongo yando nakwingila pakati.",
+          "cause": "Ulemu wamavu unahu mwomwo yavula yamwaza chipwe kuhona kuhaka uto.",
+          "nutrients_needed": "Ulemu wa Nitrogen wakukwasa matondo amanyike kaye akose.",
+          "organic_treatments": [
+            "Hakenu uto wazembe chipwe watumbi mukati yamalongo a mawundwe.",
+            "Hingisenu meya auto wazembe hanyi yamwiji.",
+            "Kunenu mandondo hamwe na mawundwe linga mavu akose."
+          ],
+          "chemical_treatments": [
+            "Hulisenu vakulweza vyakuna (local extension officers) vyawanga wamwaza wakupombela navizalo vyakulikafwa.",
+            "Kanda mukapombela wanga uze kamwajiwukileko."
+          ],
+          "prevention": "Hakenu uto omu munakune; lumununenu chimboto na mandondo mumwaka wakuhiluka."
+        }
+      }
+    },
+    "cassava_healthy": {
+      "crop": "cassava",
+      "category": "healthy",
+      "status_level": "healthy",
+      "is_deficiency": false,
+      "translations": {
+        "en": {
+          "name": "Healthy Cassava",
+          "review_status": "Verified",
+          "symptoms": "Broad, deep green palmate leaves with smooth lobes and sturdy central stems without discoloration.",
+          "cause": "Disease-free stem cutting source, good soil drainage, and warm sunny growing conditions.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Mound soil gently around root bases to protect expanding tubers from sun exposure and rodents.",
+            "Maintain clean weeding around the perimeter to prevent weed competition during early growth.",
+            "Inspect weekly for whiteflies or green mites on leaf undersides."
+          ],
+          "chemical_treatments": [
+            "No chemical application needed on healthy cassava.",
+            "Ask your local agricultural extension officer for seasonal scouting advice."
+          ],
+          "prevention": "Only select healthy, thick, mature stems from disease-free plants for taking next season's planting cuttings."
+        },
+        "sw": {
+          "name": "Muhogo Wenye Afya",
+          "review_status": "Regional Translation, Field Review Recommended",
+          "symptoms": "Majani mapana yenye rangi ya kijani kibichi, yaliyonyooka bila kukunja wala kuwa na madoa.",
+          "cause": "Kutumia vipande vya shina visivyo na magonjwa, ardhi inayopitisha maji, na jua la kutosha.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Inua udongo kwenye mashina ili kufunika mizizi inayotengeneza mihogo isipigwe na jua.",
+            "Palilia magugu vizuri hasa katika miezi mitatu ya kwanza.",
+            "Kagua sehemu ya chini ya majani kila wiki kuona kama kuna wadudu weupe."
+          ],
+          "chemical_treatments": [
+            "Hakuna haja ya dawa kwa muhogo wenye afya.",
+            "Wasiliana na afisa ugani wako wa kilimo kwa maelekezo ya msimu."
+          ],
+          "prevention": "Tumia vipande bora vya mashina vilivyothibitishwa kuwa havina magonjwa wakati wa kupanda."
+        },
+        "kqn": {
+          "name": "Tumpo Wakosa Bulongo",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Mabula akatampe afita bulongo, kwabula mishinga nangwa kukonkana.",
+          "cause": "Kutemuna mishipi yawama ya kubyala ne mavu awama.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Shilai mavu pa mizhi ya tumpo amba mishingo ibule kumweka ku juba.",
+            "Sevangai nsonhi yonse iji pepi na tumpo.",
+            "Talangai munshi ya mabula kumona inyi tupembya tucheche tuji po."
+          ],
+          "chemical_treatments": [
+            "Kekabikwe bwanga pa tumpo twakosa ne.",
+            "Ipuzhai balamuna ba bujimi (local extension officers) pa bya kulama tumpo."
+          ],
+          "prevention": "Temunangai mishipi yawama yakosa ya tumpo kimye kya kubyala msimu mukwabo."
+        },
+        "lue": {
+          "name": "Tundu Wamangana",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Matondo a mahaza amangana, kavesi nakuvinyama chipwe kupya ko.",
+          "cause": "Kukuna vishingo vyamwaza vize kavyavijileko namavu amwaza.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Hingisenu mavu hamwiji yatundu linga mikila yihone kupya nalikumbi.",
+            "Limenu mwila mukati yatundu.",
+            "Talenu munshi yamatondo kumona nge viphungu viliho."
+          ],
+          "chemical_treatments": [
+            "Kashika kupombela wanga ha tundu wamangana ko.",
+            "Hulisenu vakulweza vyakuna (local extension officers) vyakulama vimbuto."
+          ],
+          "prevention": "Sakulenu vishingo vyamwaza vyakukuna mumwaka uneeza."
+        }
+      }
+    },
+    "cassava_mosaic_disease": {
+      "crop": "cassava",
+      "category": "virus",
+      "status_level": "disease",
+      "is_deficiency": false,
+      "translations": {
+        "en": {
+          "name": "Cassava Mosaic Disease (CMD)",
+          "review_status": "Verified",
+          "symptoms": "Severe yellow-green mottled patches, puckered, crinkled, and distorted leaves with severely reduced leaf size.",
+          "cause": "Cassava Mosaic Geminivirus spread through infected planting stem cuttings and transmitted by whiteflies.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Uproot (rogue) all infected cassava plants immediately, including roots, dry them and burn them away from the field.",
+            "Never take planting cuttings from a garden that has plants showing mosaic patches.",
+            "Do not harvest leaves for vegetable consumption from mosaic-diseased plants to avoid spreading sap."
+          ],
+          "chemical_treatments": [
+            "Ask your local agricultural extension officer for safe products, correct application amounts, and required protective gear.",
+            "Do not apply unknown chemicals without professional guidance."
+          ],
+          "prevention": "Obtain certified clean, disease-free stem cuttings from agricultural extension programs; plant CMD-resistant varieties."
+        },
+        "sw": {
+          "name": "Ugonjwa wa Batobato wa Muhogo (CMD)",
+          "review_status": "Regional Translation, Field Review Recommended",
+          "symptoms": "Madoa ya njano na kijani kwenye majani, majani yaliyojikunja, kupotoka, na kuwa madogo sana.",
+          "cause": "Virusi vya batobato vinavyosambazwa na vipande vya shina vilivyoambukizwa na nzi weupe.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Ng'oa mara moja mimea yote iliyoathirika pamoja na mizizi yake, ikaushe na kuichoma moto mbali na shamba.",
+            "Usichukue kamwe vipande vya shina vya kupanda kutoka kwenye mmea au shamba lenye ugonjwa huu.",
+            "Usichume kisamvu kutoka kwenye mimea iliyoathirika."
+          ],
+          "chemical_treatments": [
+            "Uliza afisa ugani wako wa kilimo kwa dawa salama zilizoidhinishwa, vipimo sahihi, na mavazi ya kinga.",
+            "Usitumie kemikali usizozijua bila ushauri wa kitaalamu."
+          ],
+          "prevention": "Panda mbegu safi zilizoidhinishwa zisizo na virusi, na chagua aina za muhogo zinazostahimili ugonjwa wa batobato."
+        },
+        "kqn": {
+          "name": "Kikolwa kya Mabula a Tumpo Akonkana (CMD)",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Mabula akonkana, alengamana maseba ne kwipompa tucheche.",
+          "cause": "Kikolwa kitamba mu mishipi ya kubyala ne tupembya tutoka.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Zulai tumpo tonse twakola ne mizhi yato, mwitwoche na kashia kutali na bujimi.",
+            "Kanda mukatemune mishipi ya kubyala kufuma ku tumpo twakolane.",
+            "Kanda mukaje masusu a tumpo twakolane."
+          ],
+          "chemical_treatments": [
+            "Ipuzhai balamuna ba bujimi (local extension officers) pa michi yawama ne bweshi bwa kufwako.",
+            "Kanda mukapompela michi yo mubula kuyuka ne."
+          ],
+          "prevention": "Kebayai mishipi yawama yalumbululwa na balamuna ba bujimi ibula kukola."
+        },
+        "lue": {
+          "name": "Musongo wa Matondo a Tundu (CMD)",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Matondo anavinyama nawa anajila munyenye, ahona kukola nawa amanyike chikuma.",
+          "cause": "Musongo wakwambulula weji kwijila navishingo vyakukuna naviphungu vyatutoka.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Vumbulenu tundu woshe unavizi namikila yindi, mwoce kakahya kwimbandu yahande.",
+            "Kanda mukatema vishingo vyakukuna kutundu uze anaviziko.",
+            "Kanda mukalya matondo atundu uze anaviziko."
+          ],
+          "chemical_treatments": [
+            "Hulisenu vakulweza vyakuna (local extension officers) vyawanga wamwaza wakupombela navizalo vyakulikafwa.",
+            "Kanda mukapombela wanga uze kamwajiwukileko."
+          ],
+          "prevention": "Kunenenu vishingo vyamangana vize vinalongeswa nakanyisa musongo uno."
+        }
+      }
+    },
+    "cassava_green_mite": {
+      "crop": "cassava",
+      "category": "pest",
+      "status_level": "disease",
+      "is_deficiency": false,
+      "translations": {
+        "en": {
+          "name": "Cassava Green Mite Damage",
+          "review_status": "Verified",
+          "symptoms": "Tiny yellowish-white pinprick speckles on young top leaves; leaf curling, stunted shoots resembling a candlestick.",
+          "cause": "Tiny green mites (Mononychellus tanajoa) feeding on young shoots during dry, hot weather.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Spray water or soapy water under young top leaves during dry spells to dislodge mite colonies.",
+            "Apply homemade botanical extracts made from soapberry or neem under infested shoots.",
+            "Encourage natural predatory mites by avoiding broad-spectrum chemical sprays."
+          ],
+          "chemical_treatments": [
+            "Ask your local agricultural extension officer for safe products, correct application amounts, and required protective gear.",
+            "Do not apply unknown chemicals without professional guidance."
+          ],
+          "prevention": "Plant early in the rainy season so cassava plants establish sturdy foliage before the dry mite season begins."
+        },
+        "sw": {
+          "name": "Uharibifu wa Utitiri Kijani wa Muhogo",
+          "review_status": "Regional Translation, Field Review Recommended",
+          "symptoms": "Madoa madogo meupe kama vidole kwenye majani machanga ya juu; majani yaliyojikunja kama mshumaa.",
+          "cause": "Vidudu vidogo sana vya utitiri kijani vinavyonyonya maji kwenye vichipukizi wakati wa kiangazi.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Nyunyizia maji yenye sabuni kidogo chini ya majani machanga wakati wa kiangazi kuangusha utitiri.",
+            "Tumia maji ya mwarobaini yaliyochujwa kunyunyizia sehemu zenye wadudu.",
+            "Ruhusu wadudu wa asili wanaokula utitiri kuishi kwa kutoleta dawa kali za kuua wadudu wote."
+          ],
+          "chemical_treatments": [
+            "Uliza afisa ugani wako wa kilimo kwa dawa salama zilizoidhinishwa, vipimo sahihi, na mavazi ya kinga.",
+            "Usitumie kemikali usizozijua bila ushauri wa kitaalamu."
+          ],
+          "prevention": "Panda mapema mwanzoni mwa msimu wa mvua ili mmea ukue vizuri kabla ya kuanza kwa kiangazi kikuu."
+        },
+        "kqn": {
+          "name": "Konaunaula kwa Tupembya Tubila bwa Tumpo",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Tufungwezye tucheche tubila mu mabula a tumpo peulu; mabula alengamana.",
+          "cause": "Tupembya tucheche tusuma mu mabula kimye kya juba ne kutwa.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Pompai mema a sabuni munshi ya mabula pa kupanga tupembya.",
+            "Shingilai mema a neem mu misongo ya tumpo.",
+            "Kanda mwaonaunaula tupembya tukwabo tuja tupembya tubila ne."
+          ],
+          "chemical_treatments": [
+            "Ipuzhai balamuna ba bujimi (local extension officers) pa michi yawama ne bweshi bwa kufwako.",
+            "Kanda mukapompela michi yo mubula kuyuka ne."
+          ],
+          "prevention": "Byalai bukiji kimye kya mvula amba tumpo tukome kanda juba likole."
+        },
+        "lue": {
+          "name": "Kupihisa cha Viphungu Vyamaputa vya Tundu",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Tumatondo twatututu twatuvinyama kuvihela vyatundu; matondo kawesi nakutanukako.",
+          "cause": "Viphungu vyavindende vyeji kusuma matondo chimene omu likumbi lyakola.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Pombelenu meya asopo munshi yamatondo linga viphungu viwe.",
+            "Hingisenu meya aneem kumutwe watundu.",
+            "Lekenu tupembe tweji kulyanga viphungu vyavindende."
+          ],
+          "chemical_treatments": [
+            "Hulisenu vakulweza vyakuna (local extension officers) vyawanga wamwaza wakupombela navizalo vyakulikafwa.",
+            "Kanda mukapombela wanga uze kamwajiwukileko."
+          ],
+          "prevention": "Kukuna chimene omu vula yatovoka linga tundu akose omu likumbi kanda lyatove."
+        }
+      }
+    },
+    "tomato_healthy": {
+      "crop": "tomato",
+      "category": "healthy",
+      "status_level": "healthy",
+      "is_deficiency": false,
+      "translations": {
+        "en": {
+          "name": "Healthy Tomato",
+          "review_status": "Verified",
+          "symptoms": "Deep green foliage, robust hairy stems, balanced flowering trusses without dark spots or leaf drop.",
+          "cause": "Adequate staking, drip or furrow irrigation avoiding wet leaves, and fertile organic soil.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Prune bottom leaves touching the ground to prevent soil-borne fungi from splashing onto foliage.",
+            "Mulch heavily around tomato plants with clean dry straw or grass to conserve soil moisture.",
+            "Stake plants upright with bamboo or wood poles to keep leaves and fruit aerated."
+          ],
+          "chemical_treatments": [
+            "No chemical sprays needed on healthy tomato foliage.",
+            "Ask your local agricultural extension officer for seasonal scouting advice."
+          ],
+          "prevention": "Rotate garden beds; do not plant tomatoes immediately after potatoes or peppers in the same bed."
+        },
+        "sw": {
+          "name": "Nyanya Yenye Afya",
+          "review_status": "Regional Translation, Field Review Recommended",
+          "symptoms": "Majani ya kijani kibichi yenye unywele safi, maua yenye afya bila madoa meusi au kuoza.",
+          "cause": "Kumwagilia vizuri bila kulowesha majani, kufunga mimea kwenye miti, na udongo wenye rutuba.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Pogoa majani ya chini yanayogusa ardhi ili kuzuia fangasi wa udongoni kupanda juu.",
+            "Weka matandazo ya nyasi kavu kuzunguka shina ili kutunza unyevu wa udongo.",
+            "Funga mmea kwenye mti wa mianzi au mti safi ili mmea unyooke na usiguse chini."
+          ],
+          "chemical_treatments": [
+            "Hakuna haja ya dawa kwa nyanya zenye afya.",
+            "Wasiliana na afisa ugani wako wa kilimo kwa maelekezo ya msimu."
+          ],
+          "prevention": "Badilisha eneo la kupanda; usipande nyanya eneo lile lile baada ya viazi mzungu au pilipili."
+        },
+        "kqn": {
+          "name": "Matimati Akosa Bulongo",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Mabula afita bulongo, bimenso bilumbuluka, kwabula mabula kufita nangwa kukonkana.",
+          "cause": "Kutekela bulongo kwabula kupompela mabula mema, ne mavu awama.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Chibulai mabula a panshi akwata panshi pa kuchinuzha bikolwa bya mu mavu.",
+            "Bikangai nsonhi yauma pa mizhi amba mavu ekale na mema.",
+            "Kashilai matimati ku bichi amba abule kuponena panshi."
+          ],
+          "chemical_treatments": [
+            "Kekabikwe bwanga pa matimati akosa ne.",
+            "Ipuzhai balamuna ba bujimi (local extension officers) pa bya kulama matimati."
+          ],
+          "prevention": "Chinuzhai bujimi; kanda mwabyala matimati mu mavu mwajinga mbatata ne."
+        },
+        "lue": {
+          "name": "Matimati Amangana",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Matondo amahaza amangana, kavesi nakuvinyama chipwe kupyako.",
+          "cause": "Kusapwila meya amwaza nakuhona kusapwila matondo, namavu amwaza.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Temonu matondo amwishi aze anahumu hamavu linga musongo uhone kwambulukila hehi.",
+            "Hakenu mwila wakukosoka hamwiji linga mavu ahone kukosoka meya.",
+            "Kasenu matimati hamiti linga ahone kuwila hamavu."
+          ],
+          "chemical_treatments": [
+            "Kashika kupombela wanga ha matimati amangana ko.",
+            "Hulisenu vakulweza vyakuna (local extension officers) vyakulama vimbuto."
+          ],
+          "prevention": "Lumununenu vihela vyakukuna; kanda mukakuna matimati hehi nahakukuna mbatata ko."
+        }
+      }
+    },
+    "tomato_early_blight": {
+      "crop": "tomato",
+      "category": "fungal",
+      "status_level": "disease",
+      "is_deficiency": false,
+      "translations": {
+        "en": {
+          "name": "Tomato Early Blight",
+          "review_status": "Verified",
+          "symptoms": "Dark brown circular spots with concentric target-board rings, surrounded by yellow haloes, starting on bottom leaves.",
+          "cause": "Fungus (Alternaria solani) surviving in old tomato residues and spreading via rain splashes and warm humid weather.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Prune off all affected lower leaves immediately and dispose of them outside the field (never add to compost).",
+            "Water only at the root base using furrows or cups; never wet tomato foliage during watering.",
+            "Spray homemade baking soda solution (1 teaspoon baking soda + 2 drops vegetable oil per liter of water) as a preventative protective film."
+          ],
+          "chemical_treatments": [
+            "Ask your local agricultural extension officer for safe products, correct application amounts, and required protective gear.",
+            "Do not apply unknown chemicals without professional guidance."
+          ],
+          "prevention": "Practice a 3-year crop rotation; space plants at least 60cm apart for good air circulation; burn crop residues after harvest."
+        },
+        "sw": {
+          "name": "Kinyausi cha Nyanya (Early Blight)",
+          "review_status": "Regional Translation, Field Review Recommended",
+          "symptoms": "Madoa ya kahawia yenye mistari ya mviringo kama alama ya shabaha, yakizungukwa na rangi ya njano kwenye majani ya chini.",
+          "cause": "Fangasi (Alternaria solani) anayeishi kwenye masalia ya zamani ya nyanya na kusambazwa na matone ya mvua.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Kata mara moja majani yote ya chini yaliyo na madoa na kuyatupa mbali na shamba (usiweke kwenye mboji).",
+            "Mwagia maji kwenye shina tu; usimwagie maji juu ya majani wakati wa jua au jioni.",
+            "Nyunyizia mchanganyiko wa baking soda (kijiko 1 kwa lita ya maji na matone ya mafuta) kulinda majani yaliyobaki."
+          ],
+          "chemical_treatments": [
+            "Uliza afisa ugani wako wa kilimo kwa dawa salama zilizoidhinishwa, vipimo sahihi, na mavazi ya kinga.",
+            "Usitumie kemikali usizozijua bila ushauri wa kitaalamu."
+          ],
+          "prevention": "Badilisha eneo la kupanda kila baada ya misimu miwili; acha nafasi ya kutosha ya sentimita 60 kati ya mmea na mmea."
+        },
+        "kqn": {
+          "name": "Kikolwa kya Mabula Afita mu Matimati",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Bipunda bifita byashinzunguluka mu mabula a panshi a matimati; mabula apwa kuuma.",
+          "cause": "Kikolwa kya bufunzu kitamba mu mabula auma na mvula yakwasha.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Chibulai mabula akola ne kwiaja panse ya bujimi kanda mwaabika mu mufuno ne.",
+            "Tekelangai mema panshi pa mizhi kanda mwasanganyikisha mabula ne.",
+            "Shingilai mema a baking soda pa mabula asheleko."
+          ],
+          "chemical_treatments": [
+            "Ipuzhai balamuna ba bujimi (local extension officers) pa michi yawama ne bweshi bwa kufwako.",
+            "Kanda mukapompela michi yo mubula kuyuka ne."
+          ],
+          "prevention": "Panganyai bichi bya matimati amba mwela upitepo bulongo; chinuenai bujimi."
+        },
+        "lue": {
+          "name": "Musongo Wakwoka cha Matondo a Matimati",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Zitondo zanjila zili nachizinga chajila munyenye kumatondo amwishi.",
+          "cause": "Musongo wafungus weji kwijila namatondo akale omu vula yaloka.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Temonu matondo anavizi nawaweche kwimbandu yahande kanda muwahaka muuto ko.",
+            "Sapwilenu meya hamwiji kahashi kusapwila matondo ko.",
+            "Pombelenu meya asoda kumatondo amangana aze asala."
+          ],
+          "chemical_treatments": [
+            "Hulisenu vakulweza vyakuna (local extension officers) vyawanga wamwaza wakupombela navizalo vyakulikafwa.",
+            "Kanda mukapombela wanga uze kamwajiwukileko."
+          ],
+          "prevention": "Kunenu matimati havihela vyakulikomboka; zalisenu vihela mukati kavamati."
+        }
+      }
+    },
+    "tomato_potassium_deficiency": {
+      "crop": "tomato",
+      "category": "deficiency",
+      "status_level": "warning",
+      "is_deficiency": true,
+      "translations": {
+        "en": {
+          "name": "Tomato Potassium Deficiency",
+          "review_status": "Verified",
+          "symptoms": "Yellowing of outer leaf margins progressing inward, followed by dry scorched leaf edges, poor fruit filling, and blotchy ripening.",
+          "cause": "Depletion of soil potassium due to heavy cropping, sandy soils, or acidic soil locking up nutrients.",
+          "nutrients_needed": "Potassium (K) to support water regulation, fruit firmness, and complete color ripening.",
+          "organic_treatments": [
+            "Sprinkle cold, dry clean wood ash lightly around the root zone (approx. 1 handful per 2 plants) and water in well.",
+            "Apply banana peel tea or compost enriched with fruit waste around the base.",
+            "Incorporate composted cattle kraal manure into the topsoil around the drip line."
+          ],
+          "chemical_treatments": [
+            "Ask your local agricultural extension officer for safe products, correct application amounts, and required protective gear.",
+            "Do not apply unknown chemicals without professional guidance."
+          ],
+          "prevention": "Test and amend soil before transplanting; add organic wood ash and well-composted manure at initial bed preparation."
+        },
+        "sw": {
+          "name": "Upungufu wa Potassium Katika Nyanya",
+          "review_status": "Regional Translation, Field Review Recommended",
+          "symptoms": "Kingo za majani kugeuka njano kisha kukauka kama zimeungua na moto; matunda kutokomaa sawasawa na kuwa na madoa.",
+          "cause": "Ukosefu wa madini ya potassium ardhini kutokana na udongo wa kichanga au kulima bila mbolea ya asili.",
+          "nutrients_needed": "Potassium (K) kusaidia unene wa matunda, ubora wa rangi, na kinga ya mmea dhidi ya ukame.",
+          "organic_treatments": [
+            "Nyunyizia majivu safi ya jikoni yaliyopoa kidogo kwenye udongo kuzunguka shina (kiganja kimoja kwa mimea miwili) kisha mwagia maji.",
+            "Weka mboji ya maganda ya ndizi au mabaki ya matunda kwenye shina.",
+            "Changanya samadi ya ng'ombe iliyoiva vizuri kwenye ardhi kuzunguka mmea."
+          ],
+          "chemical_treatments": [
+            "Uliza afisa ugani wako wa kilimo kwa dawa salama zilizoidhinishwa, vipimo sahihi, na mavazi ya kinga.",
+            "Usitumie kemikali usizozijua bila ushauri wa kitaalamu."
+          ],
+          "prevention": "Weka majivu safi ya mbao na samadi iliyoiva vizuri wakati wa kuandaa mashimo ya kupandia nyanya."
+        },
+        "kqn": {
+          "name": "Kupwa kwa Mufuno wa Potassium mu Matimati",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Ku mpepela ya mabula abila maseba ne kupya nobe na kashia; bipansha bikoma bicheche.",
+          "cause": "Mufuno wa potassium wapwa mu mavu na kubyala kimye kyonse kwabula mufuno.",
+          "nutrients_needed": "Mufuno wa Potassium wa kukwasha bipansha bikome bulongo ne kukosa.",
+          "organic_treatments": [
+            "Sanshai buto bwa kushingula bwatontola pa mizhi ya matimati ne kutekelapo mema.",
+            "Bikai biseshi bya makonde mu mavu pa mizhi.",
+            "Bikangai mufuno wa masusu pa mavu."
+          ],
+          "chemical_treatments": [
+            "Ipuzhai balamuna ba bujimi (local extension officers) pa michi yawama ne bweshi bwa kufwako.",
+            "Kanda mukapompela michi yo mubula kuyuka ne."
+          ],
+          "prevention": "Bikangai buto bwa kushingula ne mufuno kimye kya kulongolola bujimi bwa kubyala matimati."
+        },
+        "lue": {
+          "name": "Kuhona cha Ulemu wa Potassium mu Matimati",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Mimbembombe yamatondo anavizi munyenye nawa anapyanga; matimati kavesi nakwima mwazako.",
+          "cause": "Ulemu wamavu unahu mwomwo yakukuna kanawa namavu amusenga.",
+          "nutrients_needed": "Ulemu wa Potassium wakukwasa matimati akose nawa atukile mwaza.",
+          "organic_treatments": [
+            "Sanselenu uto wakukosoka hamwiji yamatimati nawa sapwilenu meya.",
+            "Hakenu mahapa amakonde hamwiji linga mavu akose.",
+            "Hingisenu uto wazembe hamavu."
+          ],
+          "chemical_treatments": [
+            "Hulisenu vakulweza vyakuna (local extension officers) vyawanga wamwaza wakupombela navizalo vyakulikafwa.",
+            "Kanda mukapombela wanga uze kamwajiwukileko."
+          ],
+          "prevention": "Hakenu uto omu munakulongesa vihela vyakukuna matimati."
+        }
+      }
+    },
+    "not_a_leaf": {
+      "crop": "none",
+      "category": "guardrail",
+      "status_level": "warning",
+      "is_deficiency": false,
+      "translations": {
+        "en": {
+          "name": "Not a Recognized Crop Leaf",
+          "review_status": "Verified",
+          "symptoms": "The captured photograph does not contain a clear maize, cassava, or tomato leaf (detected soil, weed, hand, or non-crop foliage).",
+          "cause": "Camera angled away from crop canopy, camera too far, blurry lens, or weed/background surface photographed.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Hold phone 15–25 cm away from a single affected leaf with the leaf filling most of the frame.",
+            "Avoid harsh direct glare by shading the leaf with your hand or body.",
+            "Wipe camera lens clean and ensure leaf is in sharp focus before tapping capture."
+          ],
+          "chemical_treatments": [
+            "No chemical application. This image is not recognized as a target crop.",
+            "If your crop shows unknown symptoms, bring a live leaf sample in a sealed bag to your local agricultural extension officer."
+          ],
+          "prevention": "Always take photos in steady, indirect daylight with the affected leaf held flat."
+        },
+        "sw": {
+          "name": "Si Jani la Zao Linalotambulika",
+          "review_status": "Regional Translation, Field Review Recommended",
+          "symptoms": "Picha iliyopigwa haina jani la mahindi, muhogo, au nyanya linaloonekana wazi (imeona udongo, gugu, mkono, au mmea mwingine).",
+          "cause": "Kamera ilikuwa mbali sana, picha ina ukungu, au ulipiga picha ya magugu au ardhi.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Shika simu sentimita 15 hadi 25 kutoka kwenye jani ili jani lijaze skrini nzima.",
+            "Weka kivuli kwa mkono wako ili jua kali lisiangaze kupita kiasi kwenye kamera.",
+            "Futa kioo cha kamera yako na uhakikishe picha haitikisiki kabla ya kubonyeza Piga Picha."
+          ],
+          "chemical_treatments": [
+            "Hakuna dawa inayohitajika. Picha hii haijatambuliwa kuwa zao linalolengwa.",
+            "Ikiwa mmea wako una dalili usizozielewa, chukua sampuli ya jani kwa afisa ugani wako wa kilimo."
+          ],
+          "prevention": "Piga picha wakati wa mchana kwenye kivuli tulivu ukiwa umeshika jani vizuri."
+        },
+        "kqn": {
+          "name": "Kekijapo Libula ja Bujimi ne",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Kipikicha kyo mwashinda kechi kiji na libula ja mataba, tumpo nangwa matimati ne (kili mavu, nsonhi nangwa kuboko).",
+          "cause": "Kamera yajinga patali, nangwa libula kechi jimweka bulongo ne.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Taikai foni pepi na libula (sentimita 20) amba libula jimweke bulongo pa foni.",
+            "Kingailai libula na kuboko amba juba dibule kusamina pa kamera.",
+            "Shingulai kamera ya foni pa kuba amba kipikicha kitoke bulongo."
+          ],
+          "chemical_treatments": [
+            "Kekabikwe bwanga ne. Kino kechi kimenso kyo tuyukile ne.",
+            "Sendeleyai libula ja kimenso ku balamuna ba bujimi (local extension officers)."
+          ],
+          "prevention": "Kopangai bipikicha kimye kya mute kwabula kutingisa foni."
+        },
+        "lue": {
+          "name": "Kashi Liyembe lya Chimboto ko",
+          "review_status": "Draft Translation, Community Field Review Required",
+          "symptoms": "Chithunzi kachili naliyembe lya mawundwe, tundu chipwe matimati ko (chinamono mavu, mwila, chipwe livoko).",
+          "cause": "Foni yapwile hehi nakoko, chipwe liyembe kalyamwenejekele mwazako.",
+          "nutrients_needed": null,
+          "organic_treatments": [
+            "Hakenu foni pepi naliyembe linga liyembe lizale ha foni.",
+            "Kuvwilikizenu nalivoko linga likumbi lihone kutuma ha kamera.",
+            "Kombenu kamera linga chithunzi chimoneke mwaza kanda mu kope."
+          ],
+          "chemical_treatments": [
+            "Kashika kupombela wanga ko. Kachi chimboto chamangana ko.",
+            "Sendenenu liyembe lyakuzala mu kashonzi kuli vakulweza vyakuna (local extension officers)."
+          ],
+          "prevention": "Kopenunga vithunzi chimene nahakuvwila likumbi."
+        }
+      }
+    }
+  }
+}

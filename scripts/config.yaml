@@ -1,0 +1,23 @@
+# Seedling ML Pipeline Configuration File
+# Note: training_region is mandatory with NO default value.
+training_region: "Region_II_Central_Plateau" # e.g. "Region_I_Western_LowRainfall", "Region_II_Central", "Region_III_Northern_HighRainfall"
+
+data:
+  dataset_dir: "./dataset"
+  manifest_path: "./dataset/manifest.csv"
+  img_size: 224
+  batch_size: 32
+  min_images_per_class: 50
+  required_not_a_leaf_min: 100
+  crop_mismatch_margin: 0.25 # Delta_crop threshold for triggering mismatch confirmation dialog
+
+model:
+  backbone: "mobilenet_v2"
+  alpha_candidates: [1.0, 0.75, 0.5] # Tests alpha multipliers to minimize memory pressure
+  target_accuracy: 0.87
+  fine_tune_layers: 30
+  stage1_epochs: 10
+  stage2_epochs: 25
+
+calibration:
+  fp_rate_constraint: 0.05 # Objective: max Macro-F1 subject to FPR_neg <= 0.05 on negative validation cohort

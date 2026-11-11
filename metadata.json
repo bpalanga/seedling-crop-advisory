@@ -1,0 +1,6 @@
+{
+  "name": "Seedling: Crop Disease Detection & Advisory",
+  "description": "Offline-first crop disease scanner and multilingual agricultural advisory system for smallholder farmers in Zambia.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

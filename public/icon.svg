@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="128" fill="#2E7D32"/>
+  <!-- Leaf shape -->
+  <path d="M256 96C160 96 112 180 112 288C112 376 176 416 256 416C336 416 400 376 400 288C400 180 352 96 256 96Z" fill="#A5D6A7" opacity="0.9"/>
+  <!-- Leaf spine and veins -->
+  <path d="M256 128V384" stroke="#2E7D32" stroke-width="18" stroke-linecap="round"/>
+  <path d="M256 220L310 180" stroke="#2E7D32" stroke-width="14" stroke-linecap="round"/>
+  <path d="M256 260L202 220" stroke="#2E7D32" stroke-width="14" stroke-linecap="round"/>
+  <path d="M256 310L320 270" stroke="#2E7D32" stroke-width="14" stroke-linecap="round"/>
+  <path d="M256 340L210 310" stroke="#2E7D32" stroke-width="14" stroke-linecap="round"/>
+  <!-- Tech / scan target accent ring in amber -->
+  <circle cx="256" cy="270" r="140" stroke="#F9A825" stroke-width="12" stroke-dasharray="24 16"/>
+</svg>
